@@ -50,7 +50,7 @@ return [
                 ['title' => $b('Bimbingan UTBK 2026', 'UTBK 2026 Tutoring'), 'role' => $b('Tutor', 'Tutor'), 'meta' => $b('Bimbingan Belajar', 'Tutoring Program'), 'period' => '2026'],
     ],
     'projects' => [
-        ['title' => 'Hology 9.0',         'desc' => $b('Festival dan kompetisi teknologi informasi tingkat nasional untuk mahasiswa.', 'A national-level information technology festival and competition for university students.'), 'image' => 'img/project-1.svg', 'url' => '#'],
+         ['title' => 'KostKu', 'desc' => $b('Sistem informasi pengelolaan kost: calon penghuni bisa melihat kamar kosong, booking kamar, dan menjadwalkan survey. Dibangun dengan PHP dan di-deploy di Railway.', 'A boarding house management system: prospective tenants can browse available rooms, book, and schedule a survey. Built with PHP and deployed on Railway.'), 'image' => 'img/project-kostku.png', 'url' => 'https://kostku.up.railway.app/guest/index.php'],
         ['title' => 'RujukCepat Website', 'desc' => $b('Ekosistem digital yang menghubungkan masyarakat, rumah sakit, dan apotek dalam satu layanan.', 'A digital ecosystem that connects the public, hospitals, and pharmacies in a single service.'), 'image' => 'img/project-2.svg', 'url' => '#'],
         ['title' => 'RisetIn',            'desc' => $b('Platform berbasis AI yang mempercepat proses penelitian dengan menghubungkan mahasiswa dan industri.', 'An AI-powered platform that speeds up research by connecting students and industry.'), 'image' => 'img/project-3.svg', 'url' => '#'],
         ['title' => $b('Proyek Keempat', 'Fourth Project'), 'desc' => $b('Deskripsi singkat proyek kamu ditulis di sini.', 'A short description of your project goes here.'), 'image' => 'img/project-4.svg', 'url' => '#'],
